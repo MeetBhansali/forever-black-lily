@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#050408">
+    <link rel="icon" href="data:,">
+    <script>
+      document.documentElement.classList.add('animated');
+      window.addEventListener('error', (event) => {
+        if (event.target instanceof HTMLScriptElement && event.target.type === 'module') {
+          document.documentElement.classList.remove('animated');
+        }
+      }, true);
+    </script>
+    <title>Black Lily — Realistic</title>
+    <script type="module" crossorigin src="./assets/index-DcldewaM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Xu_hjpk2.css">
+  </head>
+  <body>
+    <main>
+      <figure>
+        <div class="stage">
+          <canvas id="lily" tabindex="0" role="group" aria-label="Black Asiatic lily" aria-describedby="lily-instructions"></canvas>
+          <span id="lily-instructions" hidden>Use the arrow keys to turn the lily, Enter to shimmer, or Escape to reset.</span>
+          <img src="./assets/lily-still-iFCVk278.webp" loading="lazy" alt="A floating black Asiatic lily with silver-flecked petals">
+        </div>
+      </figure>
+    </main>
+  </body>
+</html>
