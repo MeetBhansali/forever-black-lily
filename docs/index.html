@@ -1,2 +1,61 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Black Lily</title><h1>Black Lily</h1><ul><li><a href="./realistic/">Realistic lily</a></li><li><a href="./pixel/">Pixel lily</a></li></ul></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191617">
+  <title>Black Lily — Meet Bhansali</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: dark; background: #191617; color: #f1e6db; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; }
+    main { max-width: 88rem; margin: auto; padding: clamp(24px, 5vw, 76px); }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+      border-bottom: 1px solid #55494b; padding: 0 0 clamp(16px, 2vw, 32px); }
+    h1, h2, p { margin: 0; font-weight: 400; }
+    h1 { font-size: clamp(3.5rem, 8vw, 7.6rem); line-height: .98; letter-spacing: -.068em; }
+    h1 em { color: #dfb8c9; font-weight: 400; }
+    header p { font: .85rem/1.4 system-ui, sans-serif; color: #d5c5c7; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 48px);
+      margin-top: clamp(24px, 4vw, 54px); }
+    a { display: block; color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid #dfb8c9; outline-offset: 6px; }
+    figure { margin: 0; }
+    .image { display: grid; place-items: center; aspect-ratio: 1.36; overflow: hidden; background: #050408; }
+    .pixel { background: black; }
+    img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    figcaption { display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 0; border-bottom: 1px solid #55494b; }
+    h2 { font-size: clamp(1.55rem, 3vw, 2.8rem); letter-spacing: -.045em; }
+    .arrow { color: #dfb8c9; font: 1.5rem/1 system-ui, sans-serif; }
+    a:hover h2, a:focus-visible h2 { color: #dfb8c9; }
+    @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+      img { transition: transform .5s ease; }
+      a:hover img { transform: scale(1.035); }
+    }
+    @media (max-width: 640px) {
+      .gallery { grid-template-columns: 1fr; gap: 1.75rem; }
+      header p { font-size: .75rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>Black <em>Lily</em></h1><p>By Meet Bhansali</p></header>
+    <div class="gallery">
+      <a href="./realistic/">
+        <figure>
+          <div class="image"><img src="./realistic/assets/lily-still-iFCVk278.webp" width="1600" height="1213" alt=""></div>
+          <figcaption><h2>Realistic lily</h2><span class="arrow" aria-hidden="true">↗</span></figcaption>
+        </figure>
+      </a>
+      <a href="./pixel/">
+        <figure>
+          <div class="image pixel"><img src="./pixel/assets/black-lily-wide-CK5-LA33.webp" width="1716" height="1226" alt=""></div>
+          <figcaption><h2>Pink pixel lily</h2><span class="arrow" aria-hidden="true">↗</span></figcaption>
+        </figure>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
