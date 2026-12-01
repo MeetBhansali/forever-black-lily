@@ -1,3 +1,4 @@
+import { playFallback } from './motion-fallback.js';
 import { createFlower } from './flower.js';
 import { createParticles } from './particles.js';
 import { createScene } from './scene.js';
@@ -24,8 +25,10 @@ function showStill() {
   });
   stage?.key.shadow.dispose();
   stage?.renderer.dispose();
+  const holder = canvas.parentElement;
   canvas.remove();
   document.documentElement.classList.remove('animated');
+  playFallback(holder);
 }
 
 try {

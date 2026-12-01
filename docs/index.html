@@ -21,18 +21,13 @@
     a { display: block; color: inherit; text-decoration: none; }
     a:focus-visible { outline: 2px solid #dfb8c9; outline-offset: 6px; }
     figure { margin: 0; }
-    .image { display: grid; place-items: center; aspect-ratio: 1.36; overflow: hidden; background: #050408; }
-    .pixel { background: black; }
-    img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    iframe { display: block; width: 100%; aspect-ratio: 1.36; border: 0; background: #050408; }
+    figcaption a { width: 100%; display: flex; justify-content: space-between; align-items: center; }
     figcaption { display: flex; justify-content: space-between; align-items: center;
       padding: 1rem 0; border-bottom: 1px solid #55494b; }
     h2 { font-size: clamp(1.55rem, 3vw, 2.8rem); letter-spacing: -.045em; }
     .arrow { color: #dfb8c9; font: 1.5rem/1 system-ui, sans-serif; }
     a:hover h2, a:focus-visible h2 { color: #dfb8c9; }
-    @media (prefers-reduced-motion: no-preference) and (hover: hover) {
-      img { transition: transform .5s ease; }
-      a:hover img { transform: scale(1.035); }
-    }
     @media (max-width: 640px) {
       .gallery { grid-template-columns: 1fr; gap: 1.75rem; }
       header p { font-size: .75rem; }
@@ -43,18 +38,14 @@
   <main>
     <header><h1>Black <em>Lily</em></h1><p>By Meet Bhansali</p></header>
     <div class="gallery">
-      <a href="./realistic/">
-        <figure>
-          <div class="image"><img src="./realistic/assets/lily-still-iFCVk278.webp" width="1600" height="1213" alt=""></div>
-          <figcaption><h2>Realistic lily</h2><span class="arrow" aria-hidden="true">↗</span></figcaption>
-        </figure>
-      </a>
-      <a href="./pixel/">
-        <figure>
-          <div class="image pixel"><img src="./pixel/assets/black-lily-wide-CK5-LA33.webp" width="1716" height="1226" alt=""></div>
-          <figcaption><h2>Pink pixel lily</h2><span class="arrow" aria-hidden="true">↗</span></figcaption>
-        </figure>
-      </a>
+      <figure>
+        <iframe src="./realistic/" title="Interactive realistic lily"></iframe>
+        <figcaption><a href="./realistic/"><h2>Realistic lily</h2><span class="arrow" aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+      <figure>
+        <iframe src="./pixel/" title="Interactive pink pixel lily"></iframe>
+        <figcaption><a href="./pixel/"><h2>Pink pixel lily</h2><span class="arrow" aria-hidden="true">↗</span></a></figcaption>
+      </figure>
     </div>
   </main>
 </body>

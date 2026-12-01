@@ -1,3 +1,4 @@
+import { playFallback } from './motion-fallback.js';
 import { createFlower } from './flower.js';
 import { createScene } from './scene.js';
 import { animateLily } from './interaction.js';
@@ -19,6 +20,7 @@ function showStill() {
   });
   materials.forEach(material => { material.map?.dispose(); material.dispose(); });
   view?.renderer.dispose();
+  playFallback(stage);
 }
 try {
   view = createScene(canvas);
@@ -27,7 +29,7 @@ try {
     view.scene.add(flower);
     stop = animateLily(canvas, view, flower);
     canvas.addEventListener('webglcontextlost', showStill, { once: true });
-  }
+  } else showStill();
 } catch (error) {
   console.warn('Showing the still lily.', error);
   showStill();
